@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio BTS SIO SLAM – Emilien HUOT | Épreuve E5</title>
+  <link rel="stylesheet" href="assets/style/style.css">
+</head>
+<body>
+
+  <!-- Barre de navigation rapide (repères pour le jury) -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#profil" class="logo">Emilien HUOT <span>| BTS SIO SLAM</span></a>
+      <nav class="nav-right">
+        <ul class="nav-links">
+          <li><a href="#profil">Profil</a></li>
+          <li><a href="#parcours">Parcours</a></li>
+          <li><a href="#realisations">Réalisations</a></li>
+          <li><a href="#synthese">Tableau E5</a></li>
+          <li><a href="#veille">Veille</a></li>
+          <li><a href="#conclusion">Conclusion</a></li>
+        </ul>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Changer de thème">
+          <span class="theme-icon">☾</span>
+          <span class="theme-label">Mode sombre</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 0:00 - 1:00 : QUI VOUS ÊTES -->
+    <section id="profil" class="hero section">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-text">
+          <span class="hero-kicker">BTS SIO • Option SLAM • Session 2026</span>
+          <h1>Emilien HUOT<br><span class="accent" id="typing-role">Développeur d'applications</span></h1>
+          <p class="pitch">
+            Étudiant en deuxième année de BTS Services Informatiques aux Organisations (option Solutions Logicielles et Applications Métiers), je me spécialise dans le développement web et la conception de bases de données.
+          </p>
+          <div class="hero-actions">
+            <a href="#realisations" class="btn btn-primary">Voir mes réalisations</a>
+            <a href="assets/doc/Tableau_de_synthèse_Emilien_HUOT.pdf" target="_blank" class="btn btn-secondary">Tableau de synthèse (PDF)</a>
+            <a href="assets/doc/CV_Emilien_HUOT.pdf" target="_blank" class="btn btn-outline">Mon CV</a>
+          </div>
+        </div>
+
+        <div class="hero-photo-wrapper">
+          <div class="photo-ring" aria-hidden="true"></div>
+          <img src="./assets/img/photo.jpg" alt="Portrait de Emilien HUOT" class="hero-photo">
+        </div>
+      </div>
+    </section>
+
+    <!-- 1:00 - 4:00 : VOTRE PARCOURS -->
+    <section id="parcours" class="section bg-alt">
+      <div class="container">
+        <h2>Chronologie de formation & d'expérience</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="date">2025 – 2026 • BTS SIO 2e année</span>
+            <h3>Approfondissement SLAM & Stage de seconde année</h3>
+            <p><!-- À COMPLÉTER --> Architecture logicielle, cybersécurité des applications et mission professionnelle de 2e année.</p>
+          </article>
+          <article class="timeline-item">
+            <span class="date">Mai – Juin 2025 • Stage 1re année</span>
+            <h3>Développement d'un quiz d'orientation en ligne (Équipe de 3)</h3>
+            <p>Conception de la base de données SQL, développement back-end en PHP, prise en compte des retours du tuteur et mise en production pour l'école.</p>
+          </article>
+          <article class="timeline-item">
+            <span class="date">2024 – 2025 • BTS SIO 1re année</span>
+            <h3>Fondamentaux du développement & Game Jam</h3>
+            <p>Apprentissage de l'algorithmique, du développement web (HTML/CSS/JS/PHP), des bases de données relationnelles et participation à une Game Jam en équipe de 4.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4:00 - 8:00 : DEUX OU TROIS RÉALISATIONS PHARES -->
+    <section id="realisations" class="section">
+      <div class="container">
+        <h2>Projets sélectionnés & Preuves E5</h2>
+
+        <div class="cards-grid">
+          <!-- Réalisation 1 : Stage 1re année -->
+          <article class="card tilt-card">
+            <div class="card-header">
+              <span class="tag tag-pro">Stage 1re année • Équipe de 3</span>
+              <h3>Quiz d'orientation en ligne</h3>
+            </div>
+            <p>Application web développée pour mon école permettant d'orienter les utilisateurs selon leurs réponses.</p>
+            <ul class="card-details">
+              <li><strong>Ma contribution :</strong> Conception de la BDD, écriture des requêtes SQL, développement PHP et résolution des incidents/évolutions demandés par le maître de stage.</li>
+              <li><strong>Stack :</strong> PHP, SQL, HTML/CSS, Git.</li>
+            </ul>
+            <div class="card-proofs">
+              <a href="docs/preuves/stage1-quiz-orientation/MCD_MLD_quiz.pdf" target="_blank">MCD / MLD</a>
+              <a href="docs/preuves/stage1-quiz-orientation/script_bdd_quiz.sql" target="_blank">Script SQL</a>
+              <a href="docs/preuves/stage1-quiz-orientation/suivi_incidents_evolutions.pdf" target="_blank">Suivi incidents</a>
+            </div>
+          </article>
+
+          <!-- Réalisation 2 : Game Jam -->
+          <article class="card tilt-card">
+            <div class="card-header">
+              <span class="tag tag-ecole">Formation • Équipe de 4</span>
+              <h3>Jeu vidéo – Game Jam</h3>
+            </div>
+            <p>Développement d'un jeu navigateur en temps limité lors d'un événement scolaire de fin de première année.</p>
+            <ul class="card-details">
+              <li><strong>Ma contribution :</strong> Développement des mécaniques en JavaScript, coordination en mode projet à 4 et intégration du code commun.</li>
+              <li><strong>Stack :</strong> JavaScript, HTML5/CSS3, Git.</li>
+            </ul>
+            <div class="card-proofs">
+              <a href="docs/preuves/projet-gamejam/repartition_taches_git.pdf" target="_blank">Organisation & Git</a>
+            </div>
+          </article>
+
+          <!-- Réalisation 3 : Veille technologique auto-hébergée -->
+          <article class="card tilt-card">
+            <div class="card-header">
+              <span class="tag tag-ecole">Formation • Auto-hébergement</span>
+              <h3>Veille informatique via FreshRSS</h3>
+            </div>
+            <p>Mise en place d'une plateforme de veille technologique centralisée pour suivre l'actualité du développement et de la cybersécurité sans dépendre d'un service tiers.</p>
+            <ul class="card-details">
+              <li><strong>Ma contribution :</strong> Déploiement d'une machine virtuelle sous <strong>Debian 13</strong>, configuration du conteneur <strong>Docker</strong> FreshRSS et organisation des flux RSS par thématiques.</li>
+              <li><strong>Stack :</strong> FreshRSS, Docker, Debian 13, flux RSS.</li>
+            </ul>
+            <div class="card-proofs">
+              <a href="assets/doc/compose.yaml" target="_blank">compose.yaml</a>
+              <a href="docs/preuves/veille-technologique/synthese_veille.pdf" target="_blank">Synthèses de veille</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TABLEAU DE SYNTHÈSE (ANNEXE VI) -->
+    <section id="synthese" class="section bg-alt">
+      <div class="container">
+        <h2>Tableau de synthèse des compétences (Annexe VI)</h2>
+        <div class="table-wrapper">
+          <table class="synthese-table">
+            <thead>
+              <tr>
+                <th>Réalisations professionnelles</th>
+                <th>Période</th>
+                <th>Gérer le patrimoine</th>
+                <th>Répondre aux incidents</th>
+                <th>Présence en ligne</th>
+                <th>Mode projet</th>
+                <th>Mise à disposition</th>
+                <th>Développement pro</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="table-group"><td colspan="8">Réalisations en cours de formation</td></tr>
+              <tr>
+                <td>Jeu vidéo – Game Jam (JS, équipe de 4)</td>
+                <td>Fin 1re année</td>
+                <td>X</td>
+                <td></td>
+                <td></td>
+                <td>X</td>
+                <td>X</td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>Veille auto-hébergée (FreshRSS, Docker, VM Debian 13)</td>
+                <td>2024 – 2026</td>
+                <td>X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>X</td>
+                <td>X</td>
+              </tr>
+              <tr class="table-group"><td colspan="8">Réalisations en milieu professionnel – première année</td></tr>
+              <tr>
+                <td>Quiz d'orientation en ligne (PHP/SQL, équipe de 3)</td>
+                <td>Stage 1re année</td>
+                <td>X</td>
+                <td>X</td>
+                <td>X</td>
+                <td>X</td>
+                <td>X</td>
+                <td></td>
+              </tr>
+              <tr class="table-group"><td colspan="8">Réalisations en milieu professionnel – seconde année</td></tr>
+              <tr>
+                <td><!-- À COMPLÉTER --> Projet stage 2e année</td>
+                <td>Stage 2e année</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8:00 - 9:30 : VOTRE DÉVELOPPEMENT PROFESSIONNEL -->
+    <section id="veille" class="section">
+      <div class="container">
+        <h2>Architecture de veille technologique</h2>
+        <div class="veille-box">
+          <div class="veille-infra">
+            <h3>Infrastructure auto-hébergée</h3>
+            <p>Pour centraliser mes sources techniques sans dépendre d'un service tiers, j'ai déployé ma propre instance <strong>FreshRSS</strong> :</p>
+            <ul>
+              <li><strong>Système hôte :</strong> Machine virtuelle sous <strong>Debian 13</strong>.</li>
+              <li><strong>Conteneurisation :</strong> Déploiement et maintenance via <strong>Docker</strong>.</li>
+              <li><strong>Sujets suivis :</strong> <!-- À COMPLÉTER : ex. Sécurité des applications web, évolutions PHP/JS, bases de données --></li>
+            </ul>
+            <div class="card-proofs">
+              <a href="assets/doc/compose.yaml" target="_blank">Voir compose.yaml</a>
+              <a href="docs/preuves/veille-technologique/synthese_veille.pdf" target="_blank">Synthèses de veille</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9:30 - 10:00 : CE QUE VOUS VOULEZ QU'ON RETIENNE -->
+    <section id="conclusion" class="section bg-dark">
+      <div class="container">
+        <h2>Bilan & Projet professionnel</h2>
+        <p class="conclusion-text">
+          Au fil de ces deux années de BTS SIO SLAM, j'ai consolidé mes compétences en conception de bases de données, en développement web collaboratif et en déploiement de services conteneurisés, avec l'objectif de poursuivre vers <!-- ton objectif : licence pro / bachelor / alternance -->.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Portfolio BTS SIO SLAM – Session 2026 | <a href="https://github.com/" target="_blank">GitHub</a> • <a href="https://linkedin.com/" target="_blank">LinkedIn</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
